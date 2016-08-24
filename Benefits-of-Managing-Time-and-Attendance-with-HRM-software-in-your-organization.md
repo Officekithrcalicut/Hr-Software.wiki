@@ -1,0 +1,3 @@
+The human resource management system combines various systems and processes that are used to connect the human resource management and the information technology. The use of Human Resource Software (HRM) in becoming increasingly popular in many organizations due to the many benefits this technology offers.
+
+For more details : [Benefits of Managing Time and Attendance with HRM software in your organization](http://www.officekithr.com/time-and-attendance-software/)
